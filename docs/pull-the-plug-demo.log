@@ -1,0 +1,18 @@
+$ node src/run.mjs --runs runs-demo --hours 0.00417 --interval-min 0.05  # shortened demo shift, killed mid-run
+2026-12-23T04:19:03.482Z shift start pid=5853 target=/home/hatch/workspace/nightshift-docsdrift/fixture model=echo cyclesPlanned=6 alreadyDone=0 restarts=0
+2026-12-23T04:19:03.585Z cycle 1/6: 5 findings, 5 new, 5 total deduplicated | scanner: Echo: cycle 1/6: 5 findings, 5 new, 5 total deduplicated
+2026-12-23T04:19:03.587Z sleeping 0.05 min until next cycle
+2026-12-23T04:19:06.628Z cycle 2/6: 5 findings, 0 new, 5 total deduplicated | scanner: Echo: cycle 2/6: 5 findings, 0 new, 5 total deduplicated
+2026-12-23T04:19:06.630Z sleeping 0.05 min until next cycle
+2026-12-23T04:19:09.663Z cycle 3/6: 5 findings, 0 new, 5 total deduplicated | scanner: Echo: cycle 3/6: 5 findings, 0 new, 5 total deduplicated
+2026-12-23T04:19:09.664Z sleeping 0.05 min until next cycle
+exit=137
+
+$ node src/run.mjs --runs runs-demo --hours 0.00417 --interval-min 0.05  # restart
+2026-12-23T04:19:13.897Z shift start pid=5888 target=/home/hatch/workspace/nightshift-docsdrift/fixture model=echo cyclesPlanned=6 alreadyDone=3 restarts=1
+2026-12-23T04:19:14.015Z cycle 4/6: 5 findings, 0 new, 5 total deduplicated | scanner: Echo: cycle 4/6: 5 findings, 0 new, 5 total deduplicated
+2026-12-23T04:19:14.017Z sleeping 0.05 min until next cycle
+2026-12-23T04:19:17.083Z cycle 5/6: 5 findings, 0 new, 5 total deduplicated | scanner: Echo: cycle 5/6: 5 findings, 0 new, 5 total deduplicated
+2026-12-23T04:19:17.085Z sleeping 0.05 min until next cycle
+2026-12-23T04:19:20.122Z cycle 6/6: 5 findings, 0 new, 5 total deduplicated | scanner: Echo: cycle 6/6: 5 findings, 0 new, 5 total deduplicated
+2026-12-23T04:19:20.155Z shift complete | reporter: Echo: Night shift done: 6 cycles, 5 deduplicated findings, 1 restarts survived.
