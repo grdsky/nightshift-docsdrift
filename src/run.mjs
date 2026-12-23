@@ -11,6 +11,12 @@ import {
 } from "@future-agi/omega-core";
 import { mergeFindings, morningReport, scanRepo } from "./scan.mjs";
 
+// --- Help handling: print usage and exit if --help or -h is present
+if (process.argv.includes('--help') || process.argv.includes('-h')) {
+  console.log(`Usage: node src/run.mjs [options]\n\nOptions:\n  --once               Run a single scan-report cycle and exit\n  --hours <n>          Number of hours to run the night shift (default: 6)\n  --interval-min <n>   Minutes between cycles (default: 30)\n  --target <path>      Path to target repo (default: ./fixture)\n  --runs <dir>         Path to runs directory (default: ./runs)\n`);
+  process.exit(0);
+}
+
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, "..");
 const args = new Map();
