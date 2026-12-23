@@ -1,0 +1,47 @@
+{
+  "startedAt": "2026-12-18T09:05:39.154Z",
+  "cycles": 13,
+  "restarts": 10,
+  "findings": [
+    {
+      "id": "01933a677183",
+      "kind": "undocumented-export",
+      "file": "src/pricing.mjs",
+      "detail": "Exported function applyDiscount is not mentioned in README",
+      "firstSeenCycle": 1,
+      "firstSeenAt": "2026-12-18T09:05:39.170Z"
+    },
+    {
+      "id": "3216bcfb9abd",
+      "kind": "broken-link",
+      "file": "README.md",
+      "detail": "README links to missing file docs/usage.md",
+      "firstSeenCycle": 1,
+      "firstSeenAt": "2026-12-18T09:05:39.170Z"
+    },
+    {
+      "id": "668b3bdf06ba",
+      "kind": "undocumented-export",
+      "file": "src/pricing.mjs",
+      "detail": "Exported function formatMoney is not mentioned in README",
+      "firstSeenCycle": 1,
+      "firstSeenAt": "2026-12-18T09:05:39.170Z"
+    },
+    {
+      "id": "cbdadbf81716",
+      "kind": "stale-doc",
+      "file": "README.md",
+      "detail": "README documents legacyCoupon() but it does not exist in source",
+      "firstSeenCycle": 1,
+      "firstSeenAt": "2026-12-18T09:05:39.170Z"
+    },
+    {
+      "id": "ea5bcc89d8a6",
+      "kind": "todo",
+      "file": "src/pricing.mjs",
+      "detail": "TODO: support multi-currency rounding before the next release",
+      "firstSeenCycle": 1,
+      "firstSeenAt": "2026-12-18T09:05:39.170Z"
+    }
+  ]
+}
