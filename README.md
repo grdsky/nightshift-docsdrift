@@ -27,6 +27,7 @@ Requires Node.js 22.18+.
 ```bash
 npm install
 npm test                      # scanner + dedupe + report tests
+node src/run.mjs --help       # show usage and options
 node src/run.mjs --once       # one cycle against the bundled fixture repo
 node src/run.mjs --hours 6 --interval-min 30            # the real night shift
 node src/run.mjs --target /path/to/your/repo --hours 6  # your own repo
@@ -66,6 +67,9 @@ timestamped log in `runs/night-shift.log`, Omega's durable queue in
 
 - Omega (`@future-agi/omega-core`, `-sdk`, `-memory`) — agent runtime.
 - Muse (Meta AI) — scaffolded this first version during the hackathon.
-- Tirion (Sonar) — the fix-drafting step described above; a real Tirion
-  session on this repo is part of the submission package (demo video).
+- Tirion (Sonar) — used for a real fix step on this repo during the
+  hackathon: the `--help` handling in `src/run.mjs`, its test in
+  `test/help.test.mjs`, and the README line above (see demo video).
+  Findings from the crew are handed to Tirion the same way, for
+  human-approved fixes gated by SonarQube Cloud.
 - Node.js built-in test runner; zero other runtime dependencies.
